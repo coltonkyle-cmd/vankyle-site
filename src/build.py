@@ -64,7 +64,7 @@ OG_IMG = 'assets/og-default.png'
 GSV = 'a39eCfTlJxCAAO9445ophKeODE1GGXDesJ9y5xqYO3U'  # Google Search Console ownership tag
 BUILT = []
 REVIEWED = ('2026-11', 'November 2026')  # bump when lessons are re-checked; a lesson can override with "reviewed": ["YYYY-MM", "Month YYYY"]
-ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "LIHTC Explained", "parentOrganization": {"@type": "Organization", "name": "VanKyle Properties, LLC"}, "url": SITE + "/", "logo": SITE + "/assets/le.svg", "email": "colton@vankyleproperties.com", "sameAs": [u for u, _ in SOCIAL[:4]]}
+ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "LIHTC Explained", "parentOrganization": {"@type": "Organization", "name": "VanKyle Properties, LLC"}, "url": SITE + "/", "logo": SITE + "/assets/icon-192.png", "email": "colton@vankyleproperties.com", "sameAs": [u for u, _ in SOCIAL[:4]]}
 PERSON = {"@type": "Person", "@id": SITE + "/#colton", "name": "Colton Kyle", "jobTitle": "Real estate developer", "homeLocation": {"@type": "Place", "name": "Shreveport, Louisiana"}, "url": SITE + "/about.html", "image": SITE + "/assets/colton-kyle.jpg", "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Centenary College of Louisiana"}, {"@type": "CollegeOrUniversity", "name": "Louisiana Tech University"}], "sameAs": [SOCIAL[4][0]]}
 def ld(*items):
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": list(items)}, separators=(',', ':')) + '</script>'
@@ -120,7 +120,10 @@ def page(path, title, desc, cur, body, extra_head='', data='', pop=True):
 <title>{H.escape(title_tag(title), quote=False)}</title>
 <meta name="description" content="{H.escape(desc, quote=True)}">
 {seo(path, title, desc, data)}
-<link rel="icon" type="image/svg+xml" href="{p}assets/le.svg">
+<link rel="icon" href="{p}favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="{p}assets/icon-v2.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="{p}assets/icon-192.png">
+<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
 {fonts(p)}
 <link rel="stylesheet" href="{p}styles.css?v={CSSV}">{extra_head}
 </head>

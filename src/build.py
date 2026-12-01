@@ -270,9 +270,9 @@ for i, (m, l, j) in enumerate(LESSONS):
 </div></section>{GLOSS_JS}'''
     body = re.sub(r'(<table class="cmp">.*?</table>)', r'<div class="table-wrap">\1</div>', body, flags=re.S)
     url = f'learn/{l["slug"]}.html'
-    art = {"@type": "Article", "headline": l["title"], "description": meta_desc(l), "dateModified": rv[0], "inLanguage": "en", "url": f'{SITE}/{url}', "author": {"@id": PERSON["@id"]}, "publisher": {"@id": ORG["@id"]}, "image": f'{SITE}/{OG_IMG}', "isAccessibleForFree": True}
+    art = {"@type": "Article", "headline": l["title"], "description": l.get('seo_desc') or meta_desc(l), "dateModified": rv[0], "inLanguage": "en", "url": f'{SITE}/{url}', "author": {"@id": PERSON["@id"]}, "publisher": {"@id": ORG["@id"]}, "image": f'{SITE}/{OG_IMG}', "isAccessibleForFree": True}
     data = ld(art, crumbs_ld([("The course", "course.html"), (f'Module {n}: {strip(m["title"])}', f'{m["slug"]}.html'), (l["title"], url)]), PERSON, ORG)
-    page(url, f'{l["title"]} (Lesson {num})', meta_desc(l), 'course.html', body, data=data, pop=m['slug'] != 'living-there' and l['slug'] not in RENTER_SLUGS)
+    page(url, l.get('seo_title') or f'{l["title"]} (Lesson {num})', l.get('seo_desc') or meta_desc(l), 'course.html', body, data=data, pop=m['slug'] != 'living-there' and l['slug'] not in RENTER_SLUGS)
 
 # module overview pages
 for i, m in enumerate(MODS):

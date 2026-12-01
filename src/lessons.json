@@ -15,7 +15,9 @@
     ],
     "more": "<h3>Where the credits come from</h3>\n<p>Congress sets the formula and the IRS adjusts it for inflation each year. For 2027, each state gets the greater of $3.53 per resident or $4,082,400. That pot covers the competitive 9% credits. The 4% credits work differently: they aren't capped by that formula, but they need tax-exempt bonds, and bonds are capped by a separate limit. See <a href=\"state-credit-budget.html\">your state's credit budget</a> and <a href=\"bond-volume-cap.html\">the bond cap</a>.</p>\n<h3>Why a tax credit instead of a grant</h3>\n<p>The government could just write checks to build apartments. The tax credit does something different: it brings in private investors whose money is at risk for 15 years. If the property is badly run or breaks the rules, the investor can lose credits. That gives the investor a reason to watch the deal closely, which is a big part of why the program has lasted since 1986.</p>\n<p>It also means the property is privately owned and privately managed. The government sets the rules and checks compliance, but it doesn't run the building.</p>\n<h3>How big it is</h3>\n<p>Since 1986, the program has helped finance about 4 million affordable homes, built or preserved. It's the largest source of funding for new affordable rental housing in the country.</p>\n<h3>Who's involved</h3>\n<ul><li><b>The state housing finance agency</b> writes the rules and awards the credits. See <a href=\"what-qaps-reward.html\">what QAPs reward</a>.</li>\n<li><b>The developer</b> finds the site, applies, builds and usually stays on as the general partner. See <a href=\"deal-team.html\">the deal team</a>.</li>\n<li><b>The investor</b> buys the credits, usually through a syndicator. See <a href=\"who-owns-the-deal.html\">who owns the deal</a>.</li>\n<li><b>The residents</b> have to income-qualify. See <a href=\"who-can-live-there.html\">who can live there</a>.</li></ul>\n<h3>Common questions</h3>\n<p><b>Is it a tax break for the developer?</b> Not really. The developer sells the credits. The tax benefit goes to the investor, and the cash goes into the building.</p>\n<p><b>Do residents get a tax credit?</b> No. Residents get a lower, capped rent.</p>\n<p><b>Is it the same as Section 8?</b> No. Section 8 vouchers help a renter pay rent. The tax credit helps pay to build the apartment. A renter can use a voucher at a tax credit property, though. See <a href=\"voucher-rule.html\">the voucher rule</a>.</p>",
     "slug": "what-is-lihtc",
-    "tool": null
+    "tool": null,
+    "seo_title": "What Is LIHTC? The Low-Income Housing Tax Credit",
+    "seo_desc": "What is LIHTC? The Low-Income Housing Tax Credit (Section 42) explained in plain English: who funds it, how states award it, and what it builds."
    },
    {
     "id": "not-public",
@@ -27,7 +29,9 @@
     ],
     "more": "<h3>Side by side</h3>\n<table class=\"cmp\"><thead><tr><th></th><th>Public housing</th><th>Tax credit (LIHTC)</th><th>Housing Choice Voucher</th></tr></thead><tbody>\n<tr><td>Who owns it</td><td>Local housing authority</td><td>Usually a private partnership</td><td>Any landlord who accepts it</td></tr>\n<tr><td>What's subsidized</td><td>The building and its operations</td><td>The cost to build</td><td>The renter's rent</td></tr>\n<tr><td>How rent is set</td><td>About 30% of the household's income</td><td>Capped by the unit's income limit</td><td>Renter pays about 30% of income; the voucher covers the rest, up to a limit</td></tr>\n<tr><td>Who checks the rules</td><td>HUD</td><td>The state agency and the IRS</td><td>The housing authority</td></tr></tbody></table>\n<h3>An example of how rent works</h3>\n<div class=\"callout\"><b>Example, made-up numbers:</b> two families live in identical 60% AMI apartments where the capped rent is $1,050. One earns right at the limit; the other earns half that. Both pay $1,050. If the second family has a voucher, they pay about 30% of their income and the voucher pays the rest.</div>\n<p>That's why tax credit housing alone isn't always affordable for the lowest-income families, and why many deals pair the credits with vouchers or other rental assistance.</p>\n<p>One detail: when a family has a voucher, the voucher's share isn't counted toward the tax credit rent cap. So the total rent on a voucher unit can sometimes be higher than the cap, as long as the family's share stays within it.</p>\n<h3>Where they overlap</h3>\n<p>Many old public housing sites are being rebuilt with tax credits through RAD and Section 18. The housing authority often stays involved as a partner or landlord, and units can keep deep rental assistance. See <a href=\"rad.html\">the RAD lesson</a>.</p>\n<h3>Common misconceptions</h3>\n<p><b>\"It's government housing.\"</b> Usually not. Most tax credit properties are privately owned and managed, and they often look like any other new apartment complex.</p>\n<p><b>\"Rent is based on what I make.\"</b> Not in a tax credit unit, unless you also have a voucher or other rental assistance.</p>",
     "slug": "not-public-housing",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC vs. Public Housing: The Key Differences",
+    "seo_desc": "LIHTC housing isn't public housing. Who owns it, who manages it, and why tax credit rent is capped by the unit, not by your income."
    },
    {
     "id": "how-long",
@@ -39,7 +43,9 @@
     ],
     "more": "<h3>The timeline</h3>\n<table class=\"cmp\"><thead><tr><th>When</th><th>What happens</th><th>Who enforces it</th></tr></thead><tbody>\n<tr><td>Placed in service</td><td>The building is ready for residents; the clocks start</td><td></td></tr>\n<tr><td>Years 1&ndash;10</td><td>Investor claims credits each year</td><td>IRS</td></tr>\n<tr><td>Years 1&ndash;15</td><td>Compliance period: incomes checked, rents capped</td><td>State agency and IRS (credits can be recaptured)</td></tr>\n<tr><td>Years 16&ndash;30+</td><td>Extended use: rules still apply</td><td>State agency, through the recorded agreement</td></tr></tbody></table>\n<h3>Why there are two enforcers</h3>\n<p>During the first 15 years, breaking the rules can cost the investor credits, so the IRS has teeth. After year 15, there are no credits left to take back. The affordability rules keep going because they're written into a recorded agreement on the property, often called a LURA (land use restriction agreement). The state enforces that agreement, and it binds whoever owns the property.</p>\n<h3>Why many deals last longer than 30 years</h3>\n<p>Federal law requires states to favor projects that stay affordable the longest. So many states award points for longer commitments, or require them outright. California's agreements run 55 years.</p>\n<h3>What happens at the end</h3>\n<p>When the agreement finally ends, an owner may be able to move to market rents. In practice, many properties get rehabbed with new credits and a new agreement first, which resets the clock. Losing affordable units this way is a real concern for housing advocates, often called \"expiring use.\"</p>\n<h3>Common questions</h3>\n<p><b>Can the rules end early?</b> Rarely. One path, the qualified contract, is covered in <a href=\"year-15.html\">the Year 15 lesson</a>. Many states now require owners to give it up.</p>\n<p><b>Do residents have to move at year 15?</b> No. The rent rules continue through extended use.</p>",
     "slug": "how-long-it-stays-affordable",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Compliance Period & Extended Use: 30 Years",
+    "seo_desc": "How long LIHTC properties stay affordable: the 10-year credit period, the 15-year compliance period and 15+ years of extended use."
    },
    {
     "id": "who",
@@ -51,7 +57,9 @@
     ],
     "more": "<h3>Where income limits come from</h3>\n<p>HUD publishes income limits for tax credit properties every year, by county or metro area and by household size. They're called MTSP limits (Multifamily Tax Subsidy Project). The 50% and 60% limits are the ones most deals use. Pick yours below.</p>\n<div class=\"w-widget w-county-limits\"></div>\n<h3>How rent is figured</h3>\n<p>Rent is tied to the size of the apartment, not who actually lives in it. The rule assumes 1.5 people per bedroom (one person for a studio):</p>\n<table class=\"cmp\"><thead><tr><th>Unit</th><th>Household size used</th></tr></thead><tbody>\n<tr><td>Studio</td><td>1 person</td></tr><tr><td>1 bedroom</td><td>1.5 people</td></tr><tr><td>2 bedrooms</td><td>3 people</td></tr><tr><td>3 bedrooms</td><td>4.5 people</td></tr></tbody></table>\n<p>For half-person sizes, the limit is averaged between the two household sizes. Then: maximum gross rent = 30% of that income limit, divided by 12. Try it in the <a href=\"../tools/rent-cap.html\">rent cap calculator</a>.</p>\n<h3>What counts as income</h3>\n<p>Generally the same definition HUD uses for Section 8: wages, Social Security, pensions, child support, and income from assets above certain amounts, for everyone in the household. The property verifies it with documents before move-in, and the household signs a certification.</p>\n<h3>The student rule, in more detail</h3>\n<p>A household where everyone is a full-time student generally can't live in a tax credit unit. Exceptions include:</p>\n<ul><li>A student receiving TANF assistance.</li>\n<li>A student in certain government job training programs.</li>\n<li>Single parents and their children, if none are claimed as dependents by someone else.</li>\n<li>Married students filing a joint return.</li>\n<li>Students who were previously in foster care.</li></ul>\n<h3>Common questions</h3>\n<p><b>Is there a minimum income?</b> Federal law doesn't set one, but many properties use a rent-to-income screen. Rules on that vary, especially for voucher holders.</p>\n<p><b>What if my household gets bigger or smaller?</b> The unit's rent doesn't change with household size. Your eligibility is based on your actual household size at move-in. See <a href=\"getting-a-raise.html\">what happens if you get a raise</a>.</p>",
     "slug": "who-can-live-there",
-    "tool": "rent-cap"
+    "tool": "rent-cap",
+    "seo_title": "LIHTC Income Limits, Rent Limits & Set-Asides",
+    "seo_desc": "Who qualifies for LIHTC housing and how rent is set: the 20/50, 40/60 and income averaging set-asides, AMI income limits and rent caps."
    },
    {
     "id": "nine-four",
@@ -63,7 +71,9 @@
     ],
     "more": "<h3>Side by side</h3>\n<table class=\"cmp\"><thead><tr><th></th><th>9% credits</th><th>4% credits</th></tr></thead><tbody>\n<tr><td>Where they come from</td><td>The state's annual credit budget</td><td>Automatic with enough tax-exempt bond financing</td></tr>\n<tr><td>How you get them</td><td>Win a scored competition (the QAP)</td><td>Get bond volume cap and meet the bond test</td></tr>\n<tr><td>Minimum annual rate</td><td>9% (new construction and rehab)</td><td>4%</td></tr>\n<tr><td>Rough value</td><td>About 70% of eligible costs</td><td>About 30% of eligible costs</td></tr>\n<tr><td>Bonds needed</td><td>No</td><td>Yes, at least 25% of building and land cost (for buildings placed in service after 2025 with some post-2025 bonds; 50% before)</td></tr>\n<tr><td>Typical challenge</td><td>Winning the award</td><td>Filling the bigger financing gap</td></tr></tbody></table>\n<h3>Why the rates are \"at least\"</h3>\n<p>The rates used to float monthly, set by the Treasury to hit the 70% and 30% values. Congress later locked in minimums: 9% for new construction and substantial rehab that isn't federally subsidized, and 4% for buildings that received allocations, or were financed by bonds issued, after 2020. Buying an existing building earns the 4% rate. Today both work as fixed rates.</p>\n<h3>See the difference</h3>\n<p>Put the same building through the <a href=\"../tools/capital-stack.html\">capital stack calculator</a> and flip between 9% and 4%. The 4% version brings in much less equity, so the gap gets much bigger.</p>\n<div class=\"callout\"><b>Example, made-up numbers:</b> $17M of eligible basis. At 9%, that's $1.53M of credit a year; at 83 cents, about $12.7M of equity. At 4%, it's $680K a year, or about $5.6M of equity. Same building, $7M less.</div>\n<h3>So why would anyone do a 4% deal?</h3>\n<ul><li>There's no annual competition to win, so it can move on the developer's timeline.</li>\n<li>Bigger projects that would blow past a state's per-deal 9% limit can still work.</li>\n<li>The bonds can carry an attractive loan, and some states pair 4% deals with their own soft money or state credits.</li></ul>\n<p>Some deals even combine the two on separate buildings, where the state allows it.</p>",
     "slug": "9-percent-vs-4-percent",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "9% vs 4% LIHTC: How the Two Credits Differ",
+    "seo_desc": "9% vs 4% low-income housing tax credits: what each is worth, why 9% credits are competitive and how 4% deals use tax-exempt bonds."
    },
    {
     "id": "capital-stack",
@@ -74,7 +84,9 @@
     ],
     "more": "<h3>Sources must equal uses</h3>\n<p>Every deal has two columns. <b>Uses</b> is what it costs: land, construction, fees, reserves. See <a href=\"development-budget.html\">the development budget</a>. <b>Sources</b> is where the money comes from. They have to match to the dollar before closing. Whatever the main sources don't cover is the <b>gap</b>.</p>\n<h3>The layers, top to bottom</h3>\n<ol><li><b>First mortgage.</b> Gets paid first from the property's income. Sized by what capped rents can support. See <a href=\"why-the-mortgage-is-small.html\">why the mortgage is small</a>.</li>\n<li><b>Soft loans.</b> Get paid only from leftover cash flow, if any, and are often forgiven at the end. See <a href=\"soft-money.html\">soft money</a>.</li>\n<li><b>Deferred developer fee.</b> Paid from cash flow after the loans. See <a href=\"developer-fee.html\">the developer fee</a>.</li>\n<li><b>Tax credit equity.</b> Not a loan at all. Investors are paid back in credits and tax losses, not cash.</li></ol>\n<h3>Try it</h3>\n<p>The <a href=\"../tools/capital-stack.html\">capital stack calculator</a> lets you change costs, rents, interest rates and credit prices and watch the gap grow or shrink. Flip between 9% and 4% to see why 4% deals need so much more soft money.</p>\n<h3>How gaps get closed</h3>\n<ul><li>Apply for more soft money (slow and competitive).</li>\n<li>Defer more of the developer fee (only as much as cash flow can realistically pay back).</li>\n<li>Cut costs through value engineering.</li>\n<li>Get a basis boost if the site qualifies. See <a href=\"basis-boost.html\">the basis boost</a>.</li>\n<li>Change the unit mix or the number of units.</li></ul>\n<p>If none of those works, the deal doesn't happen.</p>",
     "slug": "capital-stack",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "The LIHTC Capital Stack: How Deals Are Funded",
+    "seo_desc": "How an affordable housing deal is financed: tax credit equity, a small first mortgage, soft loans and grants, and deferred developer fee."
    },
    {
     "id": "pricing",
@@ -87,7 +99,9 @@
     ],
     "more": "<h3>How pricing is quoted</h3>\n<p>Pricing is stated as cents of equity per dollar of credit the investor will receive over 10 years. \"83 cents\" means the investor pays $0.83 now for each $1.00 of credit it will claim.</p>\n<div class=\"callout\"><b>Example, made-up numbers:</b> a deal gets $1.5M of credit a year, or $15M over 10 years. At 83 cents, that's $12.45M of equity. At 90 cents, it's $13.5M. That 7-cent difference is $1.05M, which can decide whether the deal works.</div>\n<h3>What moves the price</h3>\n<ul><li><b>CRA demand:</b> banks that want Community Reinvestment Act credit in a market compete for deals there.</li>\n<li><b>Investors' tax appetite:</b> credits only help investors with enough tax liability to use them.</li>\n<li><b>Interest rates:</b> higher rates make investors want a higher return, which lowers the price.</li>\n<li><b>Supply:</b> when deals grow faster than investor money, prices fall. That happened in 2026, with a 2025 backlog, easier 4% deals and 12% more 9% credits all hitting at once.</li>\n<li><b>Deal risk:</b> the sponsor's track record, the market and the structure all matter.</li></ul>\n<h3>Who's buying</h3>\n<p>Most investors are banks and large companies. Many invest through syndicators, firms that pool investor money into funds and buy into many deals. Some large banks invest directly.</p>\n<h3>Why developers care so much</h3>\n<p>Price is one of the biggest numbers in the whole deal. Every cent of price on a $15M credit award is $150,000 of equity. Try changing the price in the <a href=\"../tools/capital-stack.html\">capital stack calculator</a>.</p>",
     "slug": "tax-credit-pricing",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "LIHTC Pricing: Why Credits Sell for ~83 Cents",
+    "seo_desc": "Why $1 of low-income housing tax credit sells for about 83 cents: 2026 LIHTC equity pricing, investor risk and the time value of credits."
    },
    {
     "id": "2026",
@@ -101,7 +115,9 @@
     ],
     "more": "<h3>What the 12% increase means in dollars</h3>\n<p>Without the change, the 2026 amount would have been $3.05 per resident. With it, it was $3.416.</p>\n<div class=\"callout\"><b>Example, made-up numbers:</b> a state with 5 million residents gets about $1.8M more annual credit authority in 2026 than it would have. At roughly $1.5M per award, that's about one more deal a year, every year.</div>\n<h3>What the 25% bond test means</h3>\n<p>To get 4% credits, a building used to need tax-exempt bonds covering at least 50% of its building and land cost. Now it's 25%, for buildings placed in service after 2025 that have at least 5% of that cost financed with bonds issued after 2025.</p>\n<div class=\"callout\"><b>Example, made-up numbers:</b> a project with $40M of building and land cost used to need $20M of bonds. Now it needs $10M. A state's bond cap can stretch across about twice as many deals of that size.</div>\n<p>Bonds are still capped (see <a href=\"bond-volume-cap.html\">the bond cap</a>), so the change matters most in states where bond cap was the bottleneck.</p>\n<h3>What didn't change</h3>\n<ul><li>Credits are still claimed over 10 years.</li>\n<li>The 15-year compliance period and extended use stayed the same.</li>\n<li>Income limits and rent caps work the same way.</li>\n<li>No new basis boost for rural or tribal areas.</li></ul>\n<h3>Side effects to watch</h3>\n<p>Deals grew faster than investor money, which softened pricing. More 4% deals can compete for the same soft money and the same construction crews. The net effect should still be more homes, but the gap on each deal doesn't disappear.</p>",
     "slug": "2026-law-changes",
-    "tool": null
+    "tool": null,
+    "seo_title": "2026 LIHTC Changes: 12% Boost & 25% Bond Test",
+    "seo_desc": "The 2025 tax law's LIHTC changes, starting 2026: a permanent 12% increase in 9% credits and the 50% bond test cut to 25% for 4% deals."
    }
   ]
  },
@@ -122,7 +138,9 @@
     ],
     "more": "<h3>The formula, one step at a time</h3>\n<table class=\"cmp\"><thead><tr><th>Step</th><th>What it means</th><th>Example, made-up numbers</th></tr></thead><tbody>\n<tr><td>1. Eligible basis</td><td>Depreciable cost of the building and related costs (land excluded)</td><td>$12,000,000</td></tr>\n<tr><td>2. Applicable fraction</td><td>Lower of the unit share and the floor-space share that's affordable</td><td>72 of 80 units = 90%; 63,000 of 72,000 sq ft = 87.5%. Use 87.5%</td></tr>\n<tr><td>3. Qualified basis</td><td>Step 1 &times; step 2</td><td>$12,000,000 &times; 87.5% = $10,500,000</td></tr>\n<tr><td>4. Annual credit</td><td>Step 3 &times; credit rate</td><td>$10,500,000 &times; 9% = $945,000 a year</td></tr>\n<tr><td>5. Total credits</td><td>Annual credit &times; 10 years</td><td>$9,450,000</td></tr></tbody></table>\n<h3>Why the &ldquo;lower of&rdquo; rule matters</h3>\n<p>The applicable fraction uses whichever share is smaller, units or square feet. If the market-rate apartments are bigger than the affordable ones, the floor-space share drops and so does the credit. That's why most tax credit deals make every unit affordable: 100% is the simplest way to get the full credit.</p>\n<h3>The first year is usually partial</h3>\n<p>Credits start the year the building is placed in service, or the next year if the owner chooses. In the first year, the credit is based on how many apartments are actually leased to qualified households each month. Whatever is lost while the building fills up isn't gone: it's claimed in year 11. So the total stays the same, it just takes a little longer to collect.</p>\n<h3>The state checks the math three times</h3>\n<p>The credit agency has to award no more than the deal needs to be financially feasible. It reviews the sources and uses of funds when the application comes in, when credits are allocated, and when the building is placed in service. If costs come in lower, or other funding comes in higher, the final award can shrink.</p>\n<p>Run your own numbers in the <a href=\"../tools/capital-stack.html\">capital stack calculator</a>.</p>",
     "slug": "how-credits-are-sized",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "How LIHTC Is Calculated: Qualified Basis × Rate",
+    "seo_desc": "How a tax credit award is sized: eligible basis × applicable fraction = qualified basis, times the 9% or 4% credit rate. With an example."
    },
    {
     "id": "basis-boost",
@@ -137,7 +155,9 @@
     ],
     "more": "<h3>The boost in dollars</h3>\n<table class=\"cmp\"><thead><tr><th>Example, made-up numbers</th><th>No boost</th><th>With the 30% boost</th></tr></thead><tbody>\n<tr><td>Eligible basis</td><td>$12,000,000</td><td>$15,600,000</td></tr>\n<tr><td>Annual credit (100% affordable, 9%)</td><td>$1,080,000</td><td>$1,404,000</td></tr>\n<tr><td>Credits over 10 years</td><td>$10,800,000</td><td>$14,040,000</td></tr>\n<tr><td>Equity at 83 cents</td><td>$8,964,000</td><td>$11,653,200</td></tr></tbody></table>\n<p>Same building, same costs: about $2.7 million more equity. HUD designates an area as a QCT or a DDA, not both, and the boost is capped at 130% either way.</p>\n<h3>How the maps are drawn</h3>\n<ul><li><b>QCTs</b> are census tracts. HUD uses Census income and poverty data, and the tracts it picks can't hold more than 20% of a metro area's population.</li>\n<li><b>DDAs</b> compare costs to incomes, using HUD's Fair Market Rents and income limits. In metro areas, HUD has drawn DDAs by ZIP code since 2016 (called Small Area DDAs). Outside metro areas, it uses whole counties. DDAs also can't cover more than 20% of the population.</li></ul>\n<h3>What if the map changes?</h3>\n<p>Because the lists change every year, HUD's notices include a grace period. If a complete application is filed while the site is on the list, and before the next year&rsquo;s lists take effect, the deal generally keeps the boost as long as the credits are awarded (or, for a 4% deal, the bonds are issued or the building is placed in service) within 730 days of that application, under HUD&rsquo;s 2027 notice. Check the exact rule in the current HUD notice for any real deal.</p>\n<h3>The state-designated boost</h3>\n<p>Since 2008, a state can give the boost to a 9% building outside a QCT or DDA if the state decides the building needs it to be financially feasible. Each state sets its own rules in its plan (the QAP). Some use it for rural deals, some for high-opportunity areas, and some barely use it. Bond-financed 4% deals can't use this route; they need a QCT or DDA.</p>\n<h3>Check an address</h3>\n<p>HUD publishes the QCT and DDA lists and an online map where you can look up any address. Start at <a href=\"https://www.huduser.gov/portal/datasets/qct.html\">HUD User's QCT and DDA page</a>.</p>",
     "slug": "basis-boost",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "LIHTC 30% Basis Boost: QCTs and DDAs Explained",
+    "seo_desc": "The LIHTC basis boost lets deals in Qualified Census Tracts (QCTs) and Difficult Development Areas (DDAs) count 130% of eligible basis."
    },
    {
     "id": "basis-in-out",
@@ -151,7 +171,9 @@
     ],
     "more": "<h3>A budget, sorted</h3>\n<table class=\"cmp\"><thead><tr><th>Budget line (made-up numbers)</th><th>Cost</th><th>In eligible basis?</th></tr></thead><tbody>\n<tr><td>Land</td><td>$1,500,000</td><td>No</td></tr>\n<tr><td>Building construction and related site work</td><td>$14,000,000</td><td>Yes</td></tr>\n<tr><td>Architecture and engineering</td><td>$700,000</td><td>Yes</td></tr>\n<tr><td>Construction loan interest and fees</td><td>$600,000</td><td>Yes</td></tr>\n<tr><td>Developer fee (within the state cap)</td><td>$2,000,000</td><td>Yes</td></tr>\n<tr><td>Permanent loan fees</td><td>$150,000</td><td>No</td></tr>\n<tr><td>Operating and replacement reserves</td><td>$400,000</td><td>No</td></tr>\n<tr><td>Syndication and marketing</td><td>$100,000</td><td>No</td></tr>\n<tr><td><b>Total</b></td><td><b>$19,450,000</b></td><td><b>$17,300,000 in basis</b></td></tr></tbody></table>\n<p>In this example, about 89% of the total cost is in eligible basis. The other $2,150,000 doesn't generate any credits, even though the deal still has to pay for it.</p>\n<h3>The gray areas</h3>\n<p>Site work is a common debate. Work that's tied to the building, like grading under it or utility connections, is usually in. Work that is really part of the land, or that would last no matter what's built, often isn't. The line is set by tax rules and case law, not by the budget's labels. That's why deals lean on tax counsel and an accountant's cost certification.</p>\n<h3>Grants versus loans</h3>\n<p>If a federal grant pays for part of the building, eligible basis drops by the grant amount. That means fewer credits. So many federal soft funds, like HOME, are usually structured as loans to the partnership, which don't reduce basis. Since 2008, below-market federal loans no longer force a building down to the 4% rate.</p>\n<h3>The check at the end</h3>\n<p>Once the building is placed in service, the owner gets a cost certification, an audit of what was actually spent and what's in basis. The state uses it to set the final credit amount and issue IRS Form 8609, which the owner needs to claim the credits.</p>",
     "slug": "eligible-basis",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Eligible Basis: What Costs Count",
+    "seo_desc": "What counts in LIHTC eligible basis: construction, site work, soft costs, developer fee. What doesn't: land, permanent financing costs and more."
    },
    {
     "id": "award-to-cash",
@@ -164,7 +186,9 @@
     ],
     "more": "<h3>The path from award to cash</h3>\n<ol><li><b>Award.</b> The state reserves credits for the deal.</li>\n<li><b>Carryover.</b> Most 9% deals aren't built in the year they win. A carryover allocation holds the credits. To keep them, the owner generally has to spend more than 10% of the expected basis within 12 months, and place the building in service by the end of the second calendar year after the award.</li>\n<li><b>Closing.</b> The developer closes with the investor and lenders and starts construction. The first equity installment comes in.</li>\n<li><b>Construction to lease-up.</b> More installments arrive as milestones are hit.</li>\n<li><b>Form 8609.</b> After the cost certification, the state issues Form 8609, and the last installment is usually paid.</li></ol>\n<h3>A sample pay-in schedule</h3>\n<table class=\"cmp\"><thead><tr><th>Milestone (made-up percentages)</th><th>Share</th><th>Amount</th></tr></thead><tbody>\n<tr><td>Closing</td><td>20%</td><td>$1,660,000</td></tr>\n<tr><td>Construction complete</td><td>40%</td><td>$3,320,000</td></tr>\n<tr><td>Stabilized occupancy</td><td>25%</td><td>$2,075,000</td></tr>\n<tr><td>Form 8609 received</td><td>15%</td><td>$1,245,000</td></tr>\n<tr><td><b>Total</b></td><td><b>100%</b></td><td><b>$8,300,000</b></td></tr></tbody></table>\n<p>Every deal negotiates its own schedule. Because so much equity comes late, the construction loan usually covers the gap until it arrives.</p>\n<h3>How adjusters work</h3>\n<div class=\"callout\"><b>Example, made-up numbers:</b> the deal was priced on $10,000,000 of credits, but the final cost certification supports only $9,500,000, 5% less. At 83 cents, the investor's total drops by $415,000, to $7,885,000. If the first-year credits come in later than promised, a timing adjuster can cut the price too.</div>\n<p>Some agreements also have an upward adjuster if credits come in higher, usually with a cap. Either way, the price per credit is the number to watch: total equity &divide; total credits.</p>",
     "slug": "award-to-cash",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "LIHTC Equity: Turning a Credit Award into Cash",
+    "seo_desc": "What a $1 million LIHTC award turns into: $10 million of credits, about $8.3 million of investor equity, paid in installments. Worked example."
    },
    {
     "id": "nonprofit-set-aside",
@@ -176,7 +200,9 @@
     ],
     "more": "<h3>What counts as a qualified nonprofit</h3>\n<ul><li>A 501(c)(3) or 501(c)(4) organization.</li>\n<li>One of its exempt purposes includes fostering low-income housing.</li>\n<li>The state agency determines it isn't affiliated with or controlled by a for-profit organization.</li>\n<li>It owns an interest in the project, directly or through a wholly owned subsidiary.</li>\n<li>It materially participates, meaning regular, continuous and substantial involvement in development and operations throughout the compliance period, not just a name on the paperwork.</li></ul>\n<h3>Why it's at least 10%</h3>\n<p>The law says no more than 90% of a state's credit ceiling can go to projects outside the nonprofit set-aside. So the 10% is a floor, not a cap. Nonprofit-sponsored deals can also win credits in a state's other pools.</p>\n<h3>The year-15 connection</h3>\n<p>The tax code also lets a qualified nonprofit, tenant group or government agency hold a right of first refusal to buy the property after the 15-year compliance period, at a price that can be as low as the outstanding debt (not counting debt taken on in the last 5 years) plus the taxes the sale triggers. That can help keep the property affordable long term. Read more in <a href=\"the-long-game.html#year-15\">the year-15 lesson</a>.</p>\n<h3>What it means for partnerships</h3>\n<p>A for-profit developer can still be involved: it can partner with a qualified nonprofit that holds an ownership interest and is actively involved. States review these partnerships, and some QAPs ask for proof of the nonprofit's role, like board minutes or a development agreement.</p>",
     "slug": "nonprofit-set-aside",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Nonprofit Set-Aside: The 10% Rule",
+    "seo_desc": "Federal law reserves at least 10% of each state's LIHTC budget for qualified nonprofits. Who qualifies and how the set-aside works."
    },
    {
     "id": "state-budget",
@@ -190,7 +216,9 @@
     ],
     "more": "<h3>What's in a state's ceiling</h3>\n<p>The per-person amount is the biggest piece, but a state's total credit ceiling for a year adds up four parts:</p>\n<ul><li>The per-person amount (or the small-state minimum).</li>\n<li>Credits left unused from the year before. A state gets one extra year to use them.</li>\n<li>Credits returned by earlier deals that didn't use them.</li>\n<li>A share of the national pool, unused credits collected from other states and split among states that used up their own.</li></ul>\n<h3>Who gets the minimum</h3>\n<p>For 2027, the small-state minimum of $4,082,400 beats $3.53 per person in any state with fewer than about 1,156,000 residents. Bigger states get more in total, but the smallest states get more per person.</p>\n<h3>Where the budget goes</h3>\n<p>Each state's Qualified Allocation Plan (QAP) decides how to split it, often into set-asides for nonprofits, rural areas, seniors or supportive housing, with the rest competing statewide or by region. See <a href=\"winning-the-award.html#qap-rules\">what QAPs reward</a>.</p>\n<h3>Pick your state</h3>\n<div class=\"w-widget w-state-budget\" data-show=\"credits\"></div>",
     "slug": "state-credit-budget",
-    "tool": null
+    "tool": null,
+    "seo_title": "2027 LIHTC Per Capita Allocation: $3.53 per Resident",
+    "seo_desc": "Each state's 2027 9% LIHTC budget: the greater of $3.53 per resident or $4,082,400. How the per capita formula works, with an example."
    },
    {
     "id": "bond-cap",
@@ -204,7 +232,9 @@
     ],
     "more": "<h3>Why the 25% test stretches the cap</h3>\n<table class=\"cmp\"><thead><tr><th>Made-up numbers</th><th>Old 50% test</th><th>New 25% test</th></tr></thead><tbody>\n<tr><td>Building and land basis per deal</td><td>$40,000,000</td><td>$40,000,000</td></tr>\n<tr><td>Bonds needed per deal</td><td>$20,000,000</td><td>$10,000,000</td></tr>\n<tr><td>Deals $200,000,000 of housing cap can support</td><td>10</td><td>20</td></tr></tbody></table>\n<p>In practice, many deals still use more bonds than the minimum when the bonds carry a good loan. The new test applies to buildings placed in service after 2025 when bonds issued after 2025 finance at least 5% of the building-and-land basis.</p>\n<h3>How states hand it out</h3>\n<p>Every state decides by law or by an allocating agency how its cap is split. Some reserve a fixed share for multifamily housing; others take applications for all uses together. Many hold lotteries, rank applications or run rounds through the year.</p>\n<h3>Unused cap doesn't vanish right away</h3>\n<p>A state that doesn't use all its cap in a year can elect to carry it forward for certain purposes, including qualified rental housing, for up to three years.</p>\n<h3>Pick your state</h3>\n<div class=\"w-widget w-state-budget\" data-show=\"bonds\"></div>",
     "slug": "bond-volume-cap",
-    "tool": null
+    "tool": null,
+    "seo_title": "Private Activity Bond Volume Cap 2027 (4% LIHTC)",
+    "seo_desc": "The 2027 private activity bond volume cap is the greater of $135 per resident or $410.52 million per state. Why it rations 4% LIHTC deals."
    }
   ]
  },
@@ -223,7 +253,9 @@
     ],
     "more": "",
     "slug": "what-qaps-reward",
-    "tool": null
+    "tool": null,
+    "seo_title": "What Is a QAP? Qualified Allocation Plans Explained",
+    "seo_desc": "A QAP (Qualified Allocation Plan) is each state's LIHTC scoring plan. What federal law requires every QAP to reward, and how points decide awards."
    },
    {
     "id": "deal-team",
@@ -234,7 +266,9 @@
     ],
     "more": "",
     "slug": "deal-team",
-    "tool": null
+    "tool": null,
+    "seo_title": "Who's on a LIHTC Deal Team: Roles Explained",
+    "seo_desc": "The people it takes to build one tax credit deal: developer, architect, general contractor, syndicator, lenders, attorneys and more."
    },
    {
     "id": "market-study",
@@ -246,7 +280,9 @@
     ],
     "more": "",
     "slug": "market-study",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Market Study: Capture Rate & Demand",
+    "seo_desc": "Every LIHTC deal needs a third-party market study. What it measures, including capture rate, absorption and rent comparables, and why it matters."
    },
    {
     "id": "award-list",
@@ -257,7 +293,9 @@
     ],
     "more": "",
     "slug": "read-an-award-list",
-    "tool": null
+    "tool": null,
+    "seo_title": "How to Read a LIHTC Award List",
+    "seo_desc": "Every state posts its LIHTC applications and awards. How to find the list, read scores and set-asides, and learn what wins in your state."
    }
   ]
  },
@@ -278,7 +316,9 @@
     ],
     "more": "",
     "slug": "who-owns-the-deal",
-    "tool": null
+    "tool": null,
+    "seo_title": "Who Owns a LIHTC Property? LP and GP Roles",
+    "seo_desc": "In a tax credit deal the investor owns 99.99% as limited partner and the developer's affiliate runs it as general partner. How the structure works."
    },
    {
     "id": "dev-budget",
@@ -289,7 +329,9 @@
     ],
     "more": "",
     "slug": "development-budget",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Development Budget: The Six Cost Buckets",
+    "seo_desc": "Every affordable housing development budget sorts into six buckets: acquisition, hard costs, soft costs, financing, developer fee and reserves."
    },
    {
     "id": "small-mortgage",
@@ -300,7 +342,9 @@
     ],
     "more": "",
     "slug": "why-the-mortgage-is-small",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "Why LIHTC Mortgages Are Small: DSCR and NOI",
+    "seo_desc": "Capped rents mean capped NOI, so lenders size a small first mortgage on a tax credit deal. How DSCR loan sizing works, with an example."
    },
    {
     "id": "soft-money",
@@ -314,7 +358,9 @@
     ],
     "more": "",
     "slug": "soft-money",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "Affordable Housing Soft Money: HOME, CDBG, HTF",
+    "seo_desc": "The four most common soft-money sources that close the gap on LIHTC deals: HOME, CDBG, the National Housing Trust Fund and FHLB AHP."
    },
    {
     "id": "equity-pay-in",
@@ -326,7 +372,9 @@
     ],
     "more": "",
     "slug": "equity-pay-in",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Equity Pay-In Schedule Explained",
+    "seo_desc": "Tax credit equity is paid in installments tied to milestones: closing, completion, lease-up, stabilization and 8609s. Worked example."
    },
    {
     "id": "dev-fee",
@@ -338,7 +386,9 @@
     ],
     "more": "",
     "slug": "developer-fee",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "LIHTC Developer Fee: Caps and Deferred Fee",
+    "seo_desc": "How the LIHTC developer fee works: state QAP caps (often about 15%), why it's in eligible basis, and why part of it is deferred."
    },
    {
     "id": "cost-squeeze",
@@ -350,7 +400,9 @@
     ],
     "more": "",
     "slug": "construction-costs",
-    "tool": "capital-stack"
+    "tool": "capital-stack",
+    "seo_title": "Why Construction Costs Sink LIHTC Deals",
+    "seo_desc": "Tax credit rents are capped, so rising construction costs can't be passed on. How per-unit and credit caps turn extra cost into a funding gap."
    }
   ]
  },
@@ -371,7 +423,9 @@
     ],
     "more": "",
     "slug": "voucher-rule",
-    "tool": null
+    "tool": null,
+    "seo_title": "Do LIHTC Properties Accept Section 8 Vouchers?",
+    "seo_desc": "Yes. Federal law bars tax credit properties from refusing renters because they hold a Section 8 voucher. What that does and doesn't guarantee."
    },
    {
     "id": "utility-allowance",
@@ -383,7 +437,9 @@
     ],
     "more": "",
     "slug": "utility-allowance",
-    "tool": "rent-cap"
+    "tool": "rent-cap",
+    "seo_title": "LIHTC Utility Allowance: How It Lowers Rent",
+    "seo_desc": "The LIHTC rent cap is a gross rent cap that includes a utility allowance. How the allowance is set and why your rent is lower than the cap."
    },
    {
     "id": "income-averaging",
@@ -395,7 +451,9 @@
     ],
     "more": "",
     "slug": "income-averaging",
-    "tool": "rent-cap"
+    "tool": "rent-cap",
+    "seo_title": "LIHTC Income Averaging: The Four Rules",
+    "seo_desc": "LIHTC income averaging lets units range from 20% to 80% of AMI as long as they average 60% or less. The four rules, with an example."
    },
    {
     "id": "raise",
@@ -408,7 +466,9 @@
     ],
     "more": "",
     "slug": "getting-a-raise",
-    "tool": "rent-cap"
+    "tool": "rent-cap",
+    "seo_title": "LIHTC 140% Rule: What Happens If Income Rises",
+    "seo_desc": "Got a raise in a tax credit apartment? You usually keep your unit and your capped rent. How the 140% rule and next available unit rule work."
    },
    {
     "id": "rents-go-up",
@@ -422,7 +482,9 @@
     ],
     "more": "<h3>See your county's current limits</h3>\n<div class=\"w-widget w-county-limits\"></div>",
     "slug": "when-rents-go-up",
-    "tool": "rent-cap"
+    "tool": "rent-cap",
+    "seo_title": "When Can LIHTC Rents Go Up? Annual Rent Limits",
+    "seo_desc": "LIHTC rents can rise when HUD publishes new income limits each year. The 2026 increase, the 10% cap and other renter protections."
    },
    {
     "id": "senior",
@@ -434,7 +496,9 @@
     ],
     "more": "",
     "slug": "senior-housing",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Senior Housing: 55+ and 62+ Rules",
+    "seo_desc": "How age-restricted tax credit housing works: the 62+ and 55+ rules under fair housing law, and why senior deals pencil differently."
    },
    {
     "id": "accessibility",
@@ -448,7 +512,9 @@
     ],
     "more": "",
     "slug": "accessibility",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Accessibility Requirements: FHA, 504, ADA",
+    "seo_desc": "The accessibility rules every new tax credit deal meets: Fair Housing Act design rules, Section 504, the ADA and state QAP requirements."
    },
    {
     "id": "supportive-housing",
@@ -459,7 +525,9 @@
     ],
     "more": "",
     "slug": "supportive-housing",
-    "tool": null
+    "tool": null,
+    "seo_title": "What Is Supportive Housing? LIHTC + Services",
+    "seo_desc": "Supportive housing pairs affordable housing with services like case management. How it's financed with tax credits and rental assistance."
    }
   ]
  },
@@ -479,7 +547,9 @@
     ],
     "more": "",
     "slug": "deal-deadlines",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Deadlines: 10% Test and Placed in Service",
+    "seo_desc": "After a LIHTC award the clock starts: the 10% carryover test within 12 months and placed in service by the end of the second year."
    },
    {
     "id": "broke-the-rules",
@@ -492,7 +562,9 @@
     ],
     "more": "",
     "slug": "compliance-and-recapture",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Compliance, Form 8823 and Recapture",
+    "seo_desc": "How LIHTC compliance monitoring works: annual reports, file reviews and inspections, Form 8823 noncompliance and when credits are recaptured."
    },
    {
     "id": "year-15",
@@ -504,7 +576,9 @@
     ],
     "more": "",
     "slug": "year-15",
-    "tool": null
+    "tool": null,
+    "seo_title": "LIHTC Year 15: How the Investor Exits",
+    "seo_desc": "What happens at LIHTC year 15: investor exit paths, GP buyouts, nonprofit right of first refusal and the qualified contract process."
    },
    {
     "id": "rad",
@@ -518,7 +592,9 @@
     ],
     "more": "",
     "slug": "rad",
-    "tool": null
+    "tool": null,
+    "seo_title": "What Is RAD? Rental Assistance Demonstration",
+    "seo_desc": "HUD's Rental Assistance Demonstration (RAD) converts public housing to Section 8 contracts so housing authorities can use tax credits to rebuild."
    }
   ]
  }

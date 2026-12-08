@@ -352,7 +352,7 @@ if ISSUES:
         f'<li><a href="newsletter/{m["slug"]}.html"><b>Issue {m["num"]}: {H.escape(m["subject"])}</b></a><br>'
         f'<span class="muted">{m["date_text"]}</span> &middot; {H.escape(m["preview"])}</li>' for m, _ in ISSUES) + '</ul>'
 else:
-    ISSUE_LIST = '<p>The first issue goes out Tuesday, Dec. 1, 2026. Each issue is posted here after it goes out.</p>'
+    ISSUE_LIST = '<p>Issues go out the first Tuesday of each month. Each one is posted here after it goes out.</p>'
 for fn in sorted(os.listdir(f'{SRC}/pages')):
     raw = open(f'{SRC}/pages/{fn}').read()
     meta, body = raw.split('\n---\n', 1)
